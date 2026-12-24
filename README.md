@@ -234,6 +234,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/21arkumar/LeetCode-Problems/tree/master/0166-fraction-to-recurring-decimal) |
 | [0189-rotate-array](https://github.com/21arkumar/LeetCode-Problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/21arkumar/LeetCode-Problems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/21arkumar/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/21arkumar/LeetCode-Problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/21arkumar/LeetCode-Problems/tree/master/0342-power-of-four) |
 | [0650-2-keys-keyboard](https://github.com/21arkumar/LeetCode-Problems/tree/master/0650-2-keys-keyboard) |
@@ -715,4 +716,8 @@
 |  |
 | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/21arkumar/LeetCode-Problems/tree/master/1266-minimum-time-visiting-all-points) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/21arkumar/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
