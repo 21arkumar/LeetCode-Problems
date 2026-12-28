@@ -11,19 +11,15 @@ class Solution {
             String word = new String(ch);
 
             if(!map.containsKey(word)){
-                List<String> list = new ArrayList<>();
-                list.add(strs[i]);
-                map.put(word, list);
-            }else{
-                map.get(word).add(strs[i]);
+                map.put(word, new ArrayList<>());
             }
+            
+            map.get(word).add(strs[i]);
         }
 
         map.forEach((key, value) -> {
             res.add(value);
         });
-
-        Collections.sort(res, Comparator.comparingInt(List::size));
 
         return res;
     }
