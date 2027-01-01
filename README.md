@@ -483,6 +483,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/21arkumar/LeetCode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/21arkumar/LeetCode-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0268-missing-number](https://github.com/21arkumar/LeetCode-Problems/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/21arkumar/LeetCode-Problems/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/21arkumar/LeetCode-Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0611-valid-triangle-number](https://github.com/21arkumar/LeetCode-Problems/tree/master/0611-valid-triangle-number) |
 | [0794-swim-in-rising-water](https://github.com/21arkumar/LeetCode-Problems/tree/master/0794-swim-in-rising-water) |
@@ -750,4 +751,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/21arkumar/LeetCode-Problems/tree/master/0347-top-k-frequent-elements) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/21arkumar/LeetCode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
